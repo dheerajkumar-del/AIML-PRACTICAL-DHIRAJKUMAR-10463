@@ -1,11 +1,18 @@
 # AIML-PRACTICAL-DHIRAJKUMAR-10463
 # 🤖 Introduction to AI & ML - Practicals
 
+**👤 Name: Dhiraj Kumar
+**🆔 ERP No.: RU-25-10463
+
 ![Practicals](https://img.shields.io/badge/Practicals-30-blue)
 ![Prolog](https://img.shields.io/badge/Prolog-SWI--Prolog-orange)
 ![Python](https://img.shields.io/badge/Python-3.8%2B-yellow)
 
 A complete, unit-wise collection of all **30 practicals** for the course *Introduction to AI & ML* 🧠. Every program is self-contained, commented, and prints its own output when run ✅
+
+## 📖 About This Project
+
+This repository contains the practical work for the course **Introduction to AI & ML**, covering all five units from basic AI concepts and search algorithms to probabilistic reasoning, game playing and machine learning basics. Each practical has its own program with clear comments and sample output, so it is easy to read, run and revise before exams or viva 🎓
 
 ## 📚 Contents
 
@@ -20,7 +27,7 @@ A complete, unit-wise collection of all **30 practicals** for the course *Introd
 ## 📁 Repository Structure
 
 ```
-AIML_Practicals/
+AIML-Practicals/
 ├── README.md
 ├── Unit 1 Introduction to AI and Intelligent Agents/     # P01 - P06  (.pl)
 ├── Unit 2 Problem Solving and Searching/                 # P07 - P12  (.pl)
@@ -127,6 +134,32 @@ Accuracy percentage = 80.00%
 - 🗂️ Datasets (graphs, marks, loan data, etc.) are small sample data made for demonstration.
 - 🎲 `P10_simulated_annealing.pl` uses a fixed random seed, so results are reproducible.
 - 📦 `P20_bayesian_network.py` uses plain probability tables (no pgmpy needed).
+
+## 👨‍💻 Author
+
+| | |
+|---|---|
+| **Name** | Dhiraj Kumar |
+| **ERP No.** | RU-25-10463 |
+| **Course** | Introduction to AI & ML |
+| **Repository** | AIML-Practicals |
+
+## 🧰 Built With
+
+- 🦉 **SWI-Prolog 9** - logic programming (Units 1 and 2)
+- 🐍 **Python 3** - Units 3, 4 and 5
+- 📊 **NumPy, pandas, scikit-learn** - data handling and machine learning (Unit 5)
+- 🤖 **Claude (by Anthropic)** - AI assistant used to help write and test the code
+
+## 🙏 Acknowledgements
+
+- Course faculty, for the practical list and guidance 👨‍🏫
+- Prescribed textbooks and reading resources of the course 📚
+- [SWI-Prolog](https://www.swi-prolog.org/) and [scikit-learn](https://scikit-learn.org/) communities 💙
+
+## 📄 License
+
+This project is released under the [MIT License](https://opensource.org/licenses/MIT). Free to use for learning ✨
 
 ## ⭐ Support
 
